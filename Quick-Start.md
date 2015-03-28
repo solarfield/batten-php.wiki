@@ -16,3 +16,9 @@
 You should be able to access the website now by visiting `http://localhost`. If not, check the [[Troubleshooting]] guide, or [report an issue](https://github.com/mikecaines/batten-php/issues).
 
 You should also be able to access the terminal by going to the `$project` directory and running `php -f ./scripts/execute.php -- --module=simpleTest --verbose=1`.
+
+## Further Reading
+* [[Tutorial]]
+* [[Troubleshooting]]
+* [[Examples]]
+* [[About]]

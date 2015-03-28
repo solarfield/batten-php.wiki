@@ -1,2 +1,5 @@
 * [[Home]]
 * [[About]]
+* [[Quick Start]]
+* [[Tutorial]]
+* [[Troubleshooting]]

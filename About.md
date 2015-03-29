@@ -14,4 +14,8 @@ If you're like most developers, you will eventually gather a collection of utili
 
 If you build a wide variety of web applications, both in complexity and style, you might sometimes find most frameworks too specific or too elaborate for your tastes. One project is a 5-page brochure website where you just need simple URL routing, and another is a heavy-duty, data-driven, sales portal and administration interface spread over 25 separate web sites. 
 
-What subset of functionality do they actually have in common? How do you mix and match features, avoid bloat, and keep things simple? You might find batten helpful in that effort. It helps you to define and integrate collections of features, providing you with a framework particularly suited to your app's requirements.
+What subset of functionality do they actually have in common? How do you mix and match features, avoid bloat, and keep things simple? You might find batten helpful in that effort. It helps you define and integrate collections of features, providing you with a framework particularly suited to your app's requirements.
+
+## Key Concepts
+
+Ok, Enough with the mumbo-jumbo, how does batten *actually* work? Lets get into the [[Key Concepts]].

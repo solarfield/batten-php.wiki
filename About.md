@@ -18,4 +18,6 @@ What subset of functionality do they actually have in common? How do you mix and
 
 ## Key Concepts
 
-Ok, Enough with the mumbo-jumbo, how does batten *actually* work? Lets get into the [[Key Concepts]].
+Ok, Enough with the mumbo-jumbo, how does batten *actually* work? Give me details already!
+
+Lets get into the [[Key Concepts]].

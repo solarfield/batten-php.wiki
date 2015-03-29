@@ -17,6 +17,9 @@ You should be able to access the website now by visiting `http://localhost`. If 
 
 You should also be able to access the terminal by going to the `$project` directory and running `php -f ./scripts/execute.php -- --module=simpleTest --verbose=1`.
 
+## Copying `batten-stub`
+To-do: instructions for *copying* batten-stub so that you can create your own base.
+
 ## Further Reading
 * [[Tutorial]]
 * [[Troubleshooting]]

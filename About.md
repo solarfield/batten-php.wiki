@@ -8,9 +8,9 @@ The `batten-php` package is the PHP port of the batten toolkit. The [batten-stub
 
 ## Why you would want to use it
 
-If you build a wide variety of web applications, both in complexity and style, you might find most frameworks too specific or too elaborate for your tastes. One project is a one-page brochure website, and another is a large data-driven administration interface spread over 10 websites.
+Batten will be most helpful to those that build web applications with a really wide variation in complexity and style. One project is a one-page brochure website, and another is a large data-driven administration interface spread over 10 websites.
 
-What subset of functionality do they actually have in common? How do you mix and match features, avoid bloat, and keep things simple? You might find batten helpful in that effort. It helps you define and integrate collections of features, with minimal configuration, providing you with a framework particularly suited to your app's requirements.
+It avoids trying to be a one-size-fits-all solution, and instead enables you to define and integrate collections of features, with varying levels of granularity. This provides you with a framework particularly suited to your app's requirements.
 
 ## Key Concepts
 

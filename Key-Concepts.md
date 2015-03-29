@@ -10,7 +10,7 @@
 
 ## Models, Views, and Controllers (MVC)
 
-Generally speaking, [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) is a design pattern where the data, presentation, and behaviour of an application is divided into separate components. 
+Generally speaking, [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) is a design pattern where the data, presentation, and behaviour of an application are divided into separate components. 
 
 Batten uses a flavour of MVC. What responsibilities each component has, can be customized, but some notable aspects of how MVC is implemented in batten are:
  

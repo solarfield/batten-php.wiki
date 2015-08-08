@@ -8,7 +8,7 @@
 
 ## Getting Started
 1. Checkout a copy of the [batten-stub](https://github.com/mikecaines/batten-stub) project. **Note!** We want to check out a copy of *batten-stub*, not *batten-php*! A copy of batten-php is included in batten-stub. I like to checkout the project to `/var/www-multi/batten-stub`.
-1. Make sure to recursively init and update all git submodules. You can do this by going to the `$project` directory and running `git submodule update --init --recursive`.
+1. Update the dependencies by running `composer update`.
 1. Make sure Apache has *read* access to the `$project` directory. Also make sure Apache has *write* access to the `$project/files` directory (and all of its sub-directories).
 1. Copy `$project/infrastructure/apache/site.example.conf` to `site-dev.conf` and modify it as needed. This your apache config file. Symlink this file to `/etc/apache2/sites-available/batten-stub.conf`. Start the site by running `sudo a2ensite batten-stub`. Note that the actual website document root is located at `$project/www`, not `$project`.
 1. Copy `$project/www/__/app/config.example.php` to `config.php`. Open up the file and enable debug mode. Do the same thing for the `$project/scripts/app/config.example.php` file.
